@@ -38,7 +38,7 @@ end
 
 ```
 
-Copy and paste that into a file called `bobthefish_colors.fish` in your `$fish_function_path` (probably `~/.config/fish/functions/bobthefish_colors.fish`) and replace the variables with the colors you want.
+Copy and paste that into a file called `bobthefish_colors.fish` in your `$fish_function_path` (probably `~/.config/fish/functions/bobthefish_colors.fish`) and replace the color variables with the colors you want.
 
 If you want to use a base color scheme and just tweak a few things, you can change the `__bobthefish_colors default` line to reference any of the built-in color schemes. Then you can comment out or delete the lines for colors you don't want to override.
 
