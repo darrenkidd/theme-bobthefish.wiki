@@ -46,6 +46,6 @@ If you want to use a base color scheme and just tweak a few things, you can chan
 
 To test the output while creating your color scheme, you can run `bobthefish_display_colors`. To see the built-in color schemes, run `bobthefish_display_colors --all` :) 
 
-### Examples
+## Examples
 
 * [Base16-Monokai](https://github.com/oh-my-fish/theme-bobthefish/wiki/Base16-Monokai-custom-color-scheme)
