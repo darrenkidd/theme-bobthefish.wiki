@@ -1,1 +1,1 @@
-* [Custom color schemes]()
+* [Custom color schemes](https://github.com/oh-my-fish/theme-bobthefish/wiki/Custom-color-schemes)
