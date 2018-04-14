@@ -1,4 +1,4 @@
-## Custom color schemes
+# Custom color schemes
 
 To use a custom color scheme, create a function called `bobthefish_colors`:
 
